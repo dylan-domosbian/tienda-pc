@@ -1,0 +1,10 @@
+includes/db.php
+
+assets/img/uploads/*
+
+.DS_Store
+Thumbs.db
+desktop.ini
+
+.vscode/
+.idea/

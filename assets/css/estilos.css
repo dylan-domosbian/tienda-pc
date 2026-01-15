@@ -1,0 +1,117 @@
+:root {
+    --negro-fondo: #0b0e14;
+    --gris-card: #1a1d24;
+    --celeste-neon: #0dcaf0;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    background-color: var(--negro-fondo);
+    color: white;
+}
+
+/* Imágenes y Cards */
+.img-container {
+    height: 220px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: rgba(0, 0, 0, 0.3);
+    padding: 20px;
+}
+
+.card-img-top {
+    max-height: 100%;
+    width: auto;
+    object-fit: contain;
+}
+
+.card {
+    background-color: var(--gris-card);
+    border: 1px solid rgba(13, 202, 240, 0.2);
+    border-radius: 12px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease, border-color 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    border-color: var(--celeste-neon);
+    box-shadow: 0 10px 25px rgba(13, 202, 240, 0.2);
+}
+
+.card-title {
+    font-size: 1.1rem;
+    margin-bottom: 15px;
+}
+
+.card-text {
+    font-size: 1.6rem;
+}
+
+.btn-info {
+    background-color: var(--celeste-neon);
+    border-color: var(--celeste-neon);
+    color: #000;
+    font-weight: 800;
+    letter-spacing: 1px;
+    border-radius: 8px;
+    transition: all 0.3s ease;
+}
+
+.btn-info:hover {
+    background-color: #0aa3c2;
+    border-color: #0aa3c2;
+    color: #000;
+    box-shadow: 0 0 12px var(--celeste-neon);
+    transform: translateY(-2px);
+}
+
+.form-control::placeholder {
+    color: rgba(255, 255, 255, 0.5);
+}
+
+.form-control:focus {
+    background-color: #1a1d24;
+    color: white;
+    border-color: var(--celeste-neon);
+    box-shadow: 0 0 8px rgba(13, 202, 240, 0.5);
+}
+
+footer .form-control {
+    border-radius: 8px;
+    padding: 12px;
+}
+
+footer .form-control:focus {
+    background-color: #000;
+}
+
+footer h4 {
+    letter-spacing: 1px;
+    text-transform: uppercase;
+    font-size: 1.2rem;
+}
+
+.btn-carrito {
+    width: 25%;
+    height: 42px;
+    display: flex !important;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    padding: 0 !important;
+    line-height: 1;
+    transition: all 0.3s ease;
+}
+
+.btn-carrito:hover {
+    background-color: #0dcaf0;
+    transform: translateY(-2px);
+}
+
+.btn-carrito i {
+    font-size: 1.4rem;
+}
